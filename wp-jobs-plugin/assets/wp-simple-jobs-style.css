@@ -1,0 +1,102 @@
+.wp-sj-listings {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:10px
+}
+article.wp-sj-job {
+    border: 1px solid #eee;
+    border-radius: 5px;
+    box-shadow: 2px 3px 4px #eee;
+    padding:20px;
+}
+h2.job-title a {
+    font-family: inherit;
+    color: #000;
+    text-decoration: none !important;
+}
+h2.job-title {
+    margin-bottom: 10px;
+}
+.wp-sj-job-meta p {
+    margin-bottom: 3px;
+    font-family: inherit;
+    font-style: italic;
+}
+.wp-sj-job-meta {
+    padding-top: 15px;
+}
+.wp-sj-filter-taxonomy {
+    display: flex;
+    justify-content: flex-start;
+    gap: 25px;
+    padding-bottom: 20px;
+    padding-top: 5px;
+}
+.wp-sj-filter-taxonomy a.wp-jobs-taxonomy {
+    font-family: inherit;
+    color: #000;
+    text-decoration: none;
+    border: 1px solid #000;
+    padding: 2px;
+    max-width: 105px;
+    text-align: center;
+    width: 100%;;
+}
+.wp-sj-filter-taxonomy a.wp-jobs-taxonomy:hover {
+    background-color: #000;
+    color:#fff;
+    transition: 0.3s ease-in-out;
+}
+.bulk-action-request {
+    margin-bottom: 15px;
+}
+.bulk-action-request {
+    margin-bottom: 14px;
+}
+input.bulk-cb {
+    margin: 0 !important;
+}
+ a.wp-jobs-meta {
+    font-family: inherit;
+    text-decoration: none !important;
+    color: #000;
+    border: 1px solid #000;
+    max-width: 105px;
+    width: 100%;
+    display: block;
+    text-align: center;
+}
+ a.wp-jobs-meta:hover {
+    background-color: #000;
+    color:#fff;
+    transition: 0.3s ease-in-out;
+}
+a.next.page-numbers, a.prev.page-numbers {
+    background-image: url(images/arrow-right.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    font-size: 0;
+    border: 0;
+}
+a.prev.page-numbers {
+    transform: rotate(180deg);
+}
+.wp-sj-pagination {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    text-align: center;
+    padding-top: 20px;
+}
+.page-numbers {
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    border: 1px solid #bfbfbf;
+    width: 32px;
+    height: 32px;
+    align-items: center;
+    padding: 4px;
+    color: #000;
+    text-decoration: none !important;
+}
